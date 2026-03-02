@@ -1,0 +1,29 @@
+/*
+  profile.css - 个人中心页专用样式
+  包含：个人信息、我的发布、订单、收藏、Tab标签页
+*/
+
+/* Profile page */
+.profile-header{display:flex;align-items:center;gap:16px}
+.profile-header img{width:84px;height:84px;border-radius:12px}
+
+.list{display:flex;flex-direction:column;gap:10px}
+.list-item{display:flex;align-items:center;gap:12px;background:var(--card);padding:10px;border-radius:10px;box-shadow:var(--shadow)}
+.list-item img{width:92px;height:68px;object-fit:cover;border-radius:8px}
+.list-item .controls{margin-left:auto;display:flex;gap:8px}
+
+/* Tab 标签页增强样式 */
+.tab{display:flex;gap:8px;background:rgba(0,0,0,0.03);padding:6px;border-radius:10px;border:1px solid rgba(0,0,0,0.06)}
+.tab button{background:transparent;border:0;padding:10px 16px;border-radius:8px;cursor:pointer;transition:all 0.3s ease;font-weight:500;color:var(--muted)}
+.tab button:hover{background:rgba(47,158,68,0.1);color:var(--primary)}
+.tab button.active{background:var(--primary);color:white;box-shadow:0 2px 8px rgba(47,158,68,0.3)}
+
+/* 标签页内容过渡动画 */
+.tab-content{opacity:0;transform:translateY(10px);transition:opacity 0.3s ease, transform 0.3s ease}
+.tab-content.active{opacity:1;transform:translateY(0)}
+
+/* 响应式 - 个人中心特定 */
+@media (max-width:600px){
+  .tab{flex-wrap:wrap}
+  .tab button{flex:1;min-width:100px;padding:8px 12px;font-size:14px}
+}

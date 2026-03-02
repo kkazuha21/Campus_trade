@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>分类 - 校园闲置购</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/categories.css">
+</head>
+<body data-page="categories">
+  <header class="app-header">
+    <div class="topbar container">
+      <div style="display:flex;align-items:center;gap:12px">
+        <button class="hamburger" aria-label="菜单" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <a href="index.html" class="logo" aria-label="返回首页"><div class="mark">CT</div><div>校园闲置购</div></a>
+        <nav class="menu" aria-label="主导航">
+          <a href="index.html">首页</a>
+          <a href="categories.html">分类</a>
+          <a href="profile.html">我的</a>
+        </nav>
+      </div>
+      <div class="nav-actions">
+        <div class="search-box" role="search"><input placeholder="搜索商品"></div>
+        <a href="profile.html" class="user-info" aria-label="个人中心"><img src="https://i.pravatar.cc/40?img=15" alt="用户头像"><div>校园用户</div></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-title"><h3>商品分类</h3><a href="index.html">查看全部</a></div>
+      <div id="categories-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="container" style="padding:24px 20px;color:var(--muted)">© 校园闲置购</footer>
+  <script src="js/common.js"></script>
+  <script src="js/categories.js"></script>
+</body>
+</html>

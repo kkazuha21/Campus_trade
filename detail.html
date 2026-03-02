@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>商品详情 - 校园闲置购</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/detail.css">
+</head>
+<body data-page="detail">
+  <header class="app-header">
+    <div class="topbar container">
+      <div style="display:flex;align-items:center;gap:12px">
+        <button class="hamburger" aria-label="菜单" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <a href="index.html" class="logo" aria-label="返回首页"><div class="mark">CT</div><div>校园闲置购</div></a>
+        <nav class="menu" aria-label="主导航">
+          <a href="index.html">首页</a>
+          <a href="categories.html">分类</a>
+          <a href="profile.html">我的</a>
+        </nav>
+      </div>
+      <div class="nav-actions">
+        <div class="search-box" role="search"><input placeholder="搜索商品"></div>
+        <a href="profile.html" class="user-info" aria-label="个人中心"><img src="https://i.pravatar.cc/40?img=15" alt="用户头像"><div>校园用户</div></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="detail-wrap">
+      <!-- 商品展示区 -->
+      <section class="gallery">
+        <img id="main-img" class="main-img" src="" alt="商品图片">
+        <div class="thumbs" aria-label="缩略图"></div>
+      </section>
+
+      <!-- 信息与操作 -->
+      <aside class="detail-info">
+        <h2>商品标题加载中...</h2>
+        <div class="price">¥0</div>
+        <div class="badges"><div class="condition">成色：--</div></div>
+        <div class="seller">
+          <img src="" alt="卖家头像">
+          <div>
+            <div class="name">卖家昵称</div>
+            <div style="color:var(--muted);font-size:13px">在校认证卖家</div>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn buy">立即购买</button>
+          <button class="btn msg">联系卖家</button>
+        </div>
+        <div style="margin-top:12px;color:var(--muted)">上架时间：<span id="createdAt">--</span></div>
+      </aside>
+    </article>
+
+    <!-- 留言互动区 -->
+    <section class="comments">
+      <h3>留言互动</h3>
+      <div id="comments"></div>
+    </section>
+
+    <!-- 相关推荐 -->
+    <section style="margin-top:16px">
+      <h3>相关推荐</h3>
+      <div id="recommend" class="h-scroll"></div>
+    </section>
+  </main>
+
+  <footer class="container" style="padding:24px 20px;color:var(--muted)">© 校园闲置购</footer>
+  <!-- 购买成功模态弹窗（默认隐藏） -->
+  <div id="purchase-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="purchase-title">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="关闭">×</button>
+      <h4 id="purchase-title">购买成功</h4>
+      <p>感谢你的购买，交易已提交。点击下方按钮关闭并返回首页。</p>
+      <div class="modal-actions">
+        <button id="modal-close-btn" class="btn">关闭并返回首页</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 图片查看大图 lightbox -->
+  <div id="lightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-inner" id="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" aria-label="关闭大图">×</button>
+      <img id="lightbox-img" src="" alt="大图预览">
+    </div>
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/detail.js"></script>
+</body>
+</html>

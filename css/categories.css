@@ -1,0 +1,12 @@
+/*
+  categories.css - 分类页专用样式
+  包含：分类网格布局
+*/
+
+.section{background:transparent;padding:14px 0}
+.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.section-title h3{margin:0}
+
+/* 分类页特定样式 */
+#categories-grid .card{cursor:pointer;transition:transform 0.2s ease, box-shadow 0.2s ease}
+#categories-grid .card:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(15,23,42,0.1)}
